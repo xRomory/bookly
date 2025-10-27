@@ -10,7 +10,6 @@ It provides a platform for users to manage hotel listings, view locations on an 
 - **Hotel Management** – Create, read, update, and delete hotel listings.  
 - **Interactive Maps** – Integrated with **React Leaflet** for visualizing hotel locations.  
 - **Geolocation Support** – Uses PSA-sourced data to accurately map user-input addresses.  
-- **Responsive UI** – Built with **TailwindCSS** and **SCSS** for fast, adaptive styling.  
 - **Full-Stack Integration** – REST API powered by **Django ORM** and **Django REST Framework**.  
 
 ---
