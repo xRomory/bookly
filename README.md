@@ -46,7 +46,7 @@ It provides a platform for users to manage hotel listings, view locations on an 
 ### Frontend Setup
 ```bash
 # Clone the frontend branch
-git clone -b bookly-frontend https://github.com/xRomory/bookly.git
+git clone -b https://github.com/xRomory/bookly.git
 cd bookly
 
 # Install dependencies
